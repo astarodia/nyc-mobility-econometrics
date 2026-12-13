@@ -18,7 +18,7 @@ Descomprime la carpeta completa, abre `PowerBI/MovilidadNY.pbip` y pulsa **Actua
 - Sin filtros: 1.400 días. En la segunda página, al filtrar High (≥10 mm), deben quedar 142 días.
 - En la tercera página, las tres tarjetas deben mostrar −7,62 % para metro, −9,59 % para bus y +2,18 % para el cociente metro/bus. El gráfico forest y la tabla muestran los intervalos de confianza. En la cuarta página revisa las ocho especificaciones y las tres interacciones; la ACF en rezago 1 es aproximadamente 0,431 (metro) y 0,374 (bus).
 - Los filtros descriptivos no recalculan las estimaciones de R. Para cambiar el modelo se debe ejecutar el código y reconstruir las tablas embebidas y reemplazar el gráfico forest registrado.
-- Se verificaron las referencias, la geometría de los objetos visuales, las tablas embebidas y los 29 contrastes mediante Python. Falta probar la apertura, el refresco y el renderizado en Power BI Desktop. Véase `VALIDATION.md`.
+- Se verificaron las referencias, la geometría de los objetos visuales, las tablas embebidas y los 29 contrastes mediante Python. Se comprobó la apertura y visualización de las cuatro páginas en Power BI Desktop, el funcionamiento del filtro de año y la ejecución del modelo econométrico en RStudio con R 4.6.2. Se obtuvieron 29 estimaciones econométricas y los resultados principales coinciden con Power BI a la precisión mostrada. Véase VALIDATION.md., el refresco y el renderizado en Power BI Desktop. Véase `VALIDATION.md`.
 
 ### Fuentes y alcance
 
