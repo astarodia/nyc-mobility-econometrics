@@ -27,4 +27,12 @@ User-supplied Windows Power BI Desktop screenshots show all four V3 pages render
 
 Four unfiltered screenshots are included under `images/`; only the interface outside the report canvas was cropped. Data, estimates and Power BI definitions are unchanged from V3. The user should clear the year filter before saving their local report.
 
-The MTA dataset catalog lists its license as unspecified; the full Open NY terms PDF remains inaccessible in the review. Keep the complete repository private until redistribution terms are resolved.
+## RStudio execution — December 13, 2026
+
+The original econometric script was successfully executed in RStudio using R 4.6.2 on Windows. The resulting output contained 29 estimates and 11 variables.
+
+The principal regression coefficients and corresponding confidence intervals were checked against the Power BI report, confirming agreement at the displayed precision. All 29 estimates were independently audited in Python.
+
+## Data reuse review
+
+The Open NY Terms of Use were reviewed on December 13, 2026. They generally permit lawful data reuse and sharing, subject to applicable conditions and intellectual property rights. The MTA dataset-specific license remains unspecified. Original source attribution is retained.
