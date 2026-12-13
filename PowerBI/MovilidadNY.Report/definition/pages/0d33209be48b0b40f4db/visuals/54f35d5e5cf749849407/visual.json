@@ -1,0 +1,227 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "54f35d5e5cf749849407",
+  "position": {
+    "x": 24,
+    "y": 619,
+    "z": 80,
+    "width": 1392,
+    "height": 231,
+    "tabOrder": 80
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MainResults"
+                    }
+                  },
+                  "Property": "Mode"
+                }
+              },
+              "queryRef": "MainResults.Mode",
+              "nativeQueryRef": "Mode",
+              "displayName": "Mode"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MainResults"
+                    }
+                  },
+                  "Property": "Contrast"
+                }
+              },
+              "queryRef": "MainResults.Contrast",
+              "nativeQueryRef": "Contrast",
+              "displayName": "Contrast"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MainResults"
+                    }
+                  },
+                  "Property": "Adjusted difference"
+                }
+              },
+              "queryRef": "MainResults.Adjusted difference",
+              "nativeQueryRef": "Adjusted difference",
+              "displayName": "Estimate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MainResults"
+                    }
+                  },
+                  "Property": "CI lower"
+                }
+              },
+              "queryRef": "MainResults.CI lower",
+              "nativeQueryRef": "CI lower",
+              "displayName": "Lower 95%"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MainResults"
+                    }
+                  },
+                  "Property": "CI upper"
+                }
+              },
+              "queryRef": "MainResults.CI upper",
+              "nativeQueryRef": "CI upper",
+              "displayName": "Upper 95%"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MainResults"
+                    }
+                  },
+                  "Property": "Model R2"
+                }
+              },
+              "queryRef": "MainResults.Model R2",
+              "nativeQueryRef": "Model R2",
+              "displayName": "R²"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "MainResults"
+                  }
+                },
+                "Property": "Mode"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "visualContainerObjects": {
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Main regression | estimates and 95% intervals'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "16L"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {
+            "rowPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "3L"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

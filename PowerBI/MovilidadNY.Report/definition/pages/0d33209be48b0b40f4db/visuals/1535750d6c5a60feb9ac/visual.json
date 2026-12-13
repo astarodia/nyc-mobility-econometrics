@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "1535750d6c5a60feb9ac",
+  "position": {
+    "x": 916,
+    "y": 247,
+    "z": 90,
+    "width": 500,
+    "height": 360,
+    "tabOrder": 90
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "INTERPRETATION\n\nHigh precipitation is associated with fewer trips in both modes. The subway / bus ratio rises because bus trips fall relatively more.\n\nThe moderate-precipitation ratio interval includes zero. Individual switching is not observed.\n\n100 × (exp(β) − 1): conditional geometric mean difference.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "19px",
+                      "color": "#173A59"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
